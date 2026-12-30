@@ -130,7 +130,7 @@ export default function BookingModal({ open, onClose }) {
             <form className="grid gap-5 px-5 py-6 sm:grid-cols-2 sm:px-8" onSubmit={submitOnline} noValidate>
               {[
                 ['Customer Name', 'customerName', 'text', 'Your full name'],
-                ['Phone Number', 'phone', 'tel', '+91 98765 43210'],
+                ['Phone Number', 'phone', 'tel', '+91-XXXXX-XXXXX'],
               ].map(([label, name, type, placeholder]) => (
                 <label key={name} className="text-sm font-semibold">
                   {label} <span className="text-[#bd8585]">*</span>
