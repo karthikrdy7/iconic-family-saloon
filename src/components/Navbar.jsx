@@ -24,8 +24,12 @@ export default function Navbar({ onBook }) {
     <header className={`fixed inset-x-0 top-0 z-40 transition-all ${scrolled ? 'border-b border-[#f0e4df] bg-[#fffaf8]/95 shadow-[0_4px_24px_rgba(48,39,37,.04)] backdrop-blur-md' : 'bg-[#fffaf8]/90 backdrop-blur-sm'}`}>
       <nav className="container-shell flex h-20 items-center justify-between" aria-label="Main navigation">
         <a href="#home" className="flex items-center gap-3" aria-label="Iconic home">
-          <span className="grid h-10 w-10 place-items-center rounded-full border border-[#d5a2a0] text-[15px] font-bold tracking-[.08em]">I</span>
-          <span>
+          <img
+            src="/Logo.png"
+            alt="Iconic The Family Saloon"
+            className="h-14 w-14 rounded-full object-cover"
+          />
+          <span className="hidden sm:block">
             <strong className="brand-wordmark block text-xl leading-none">ICONIC</strong>
             <small className="mt-1 block text-[8px] tracking-[.32em] text-[#82736e]">THE FAMILY SALOON</small>
           </span>

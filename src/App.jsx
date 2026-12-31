@@ -180,7 +180,10 @@ function App() {
       <footer className="border-t border-[#f0e4df] bg-[#fffaf8] py-10">
         <div className="container-shell">
           <div className="grid gap-8 md:grid-cols-[1.4fr_.6fr_.8fr]">
-            <div><strong className="brand-wordmark block text-2xl">ICONIC</strong><p className="mt-3 max-w-sm text-sm leading-7 text-[#82736e]">Professional grooming, hairstyling, beauty, and personal care for the entire family.</p></div>
+            <div>
+              <img src="/Logo.png" alt="Iconic The Family Saloon" className="h-20 w-20 rounded-full object-cover" />
+              <p className="mt-3 max-w-sm text-sm leading-7 text-[#82736e]">Professional grooming, hairstyling, beauty, and personal care for the entire family.</p>
+            </div>
             <div><strong className="text-sm">Explore</strong><div className="mt-3 flex flex-col gap-2 text-sm text-[#82736e]"><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a></div></div>
             <div><strong className="text-sm">Contact</strong><div className="mt-3 flex flex-col gap-2 text-sm text-[#82736e]"><a href="tel:+917670947039">+91 76709 47039</a><a href="https://wa.me/917670947039" target="_blank" rel="noreferrer">WhatsApp</a><span>Q9G7+7G Yendada, Visakhapatnam, AP 530045</span></div></div>
           </div>
